@@ -176,7 +176,7 @@ ENABLE_VENDOR_RIL_SERVICE := true
 TARGET_SCREEN_DENSITY := 420
 
 # Security patch level
-VENDOR_SECURITY_PATCH := 2026-10-05
+VENDOR_SECURITY_PATCH := 2026-12-05
 
 # Sepolicy
 include device/lineage/sepolicy/libperfmgr/sepolicy.mk
